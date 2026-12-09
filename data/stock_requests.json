@@ -1,8 +1,161 @@
 {
   "draw": 0,
-  "recordsTotal": 24983,
-  "recordsFiltered": 24983,
+  "recordsTotal": 24992,
+  "recordsFiltered": 24992,
   "data": [
+    {
+      "srs_id": "25107",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": "2721/XI/2026/SRS",
+      "kode_customer": "INDSS",
+      "srs_no": "2958/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "INDOFOOD CBP SUKSES MAKMUR TBK, PT.",
+      "srs_product": "SOY SAUCE POWDER",
+      "kode_produk": "31700492",
+      "srs_total_qty": "2080",
+      "srs_remarks": "Open Special Remark",
+      "srs_status": "Waiting Approval",
+      "name": "Marchelina",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25106",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": "2721/XI/2026/SRS",
+      "kode_customer": "INDSS",
+      "srs_no": "2957/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "INDOFOOD CBP SUKSES MAKMUR TBK, PT.",
+      "srs_product": "SOY SAUCE POWDER",
+      "kode_produk": "31700492",
+      "srs_total_qty": "2080",
+      "srs_remarks": "Open Special Remark",
+      "srs_status": "NEW",
+      "name": "Marchelina",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25105",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": "3072/XI/2025/SRS",
+      "kode_customer": "DWIKE",
+      "srs_no": "2956/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "DUA KELINCI, PT.",
+      "srs_product": "SAVOURY OIL",
+      "kode_produk": "35800050",
+      "srs_total_qty": "390",
+      "srs_remarks": "Open Special Remark",
+      "srs_status": "Waiting Approval",
+      "name": "Ary Joko Priyanto",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25104",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "",
+      "srs_no": "2955/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "INDRA SETIAWAN",
+      "srs_product": "SAPI PANGGANG SEASONING",
+      "kode_produk": "D-107",
+      "srs_total_qty": "50",
+      "srs_remarks": "Advance",
+      "srs_status": "complete",
+      "name": "Lily",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25103",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "",
+      "srs_no": "2954/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "INDRA SETIAWAN",
+      "srs_product": "COKLAT SEASONING",
+      "kode_produk": "MT-555815 G",
+      "srs_total_qty": "50",
+      "srs_remarks": "Advance",
+      "srs_status": "complete",
+      "name": "Lily",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25102",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "UFIMA",
+      "srs_no": "2953/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "UFI MASUYA NUSANTARA, PT.",
+      "srs_product": "CHILI OIL",
+      "kode_produk": "MT-546154",
+      "srs_total_qty": "300",
+      "srs_remarks": "Advance",
+      "srs_status": "complete",
+      "name": "Budhiarto Halim",
+      "status_next": "complete"
+    },
+    {
+      "srs_id": "25101",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "DWIKE",
+      "srs_no": "2952/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "DUA KELINCI, PT.",
+      "srs_product": "SAVOURY SEASONING",
+      "kode_produk": "31102194",
+      "srs_total_qty": "525",
+      "srs_remarks": "Advance",
+      "srs_status": "complete",
+      "name": "Ary Joko Priyanto",
+      "status_next": "complete"
+    },
+    {
+      "srs_id": "25100",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": "0623/II/2026/SRS",
+      "kode_customer": "CERES",
+      "srs_no": "2951/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "MEIJI FOOD INDONESIA, PT",
+      "srs_product": "AMINO ACID POWDER",
+      "kode_produk": "31700465",
+      "srs_total_qty": "2000",
+      "srs_remarks": "Open Special Remark",
+      "srs_status": "complete",
+      "name": "Budhiarto Halim",
+      "status_next": "complete"
+    },
+    {
+      "srs_id": "25099",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": "2760/X/2025/SRS",
+      "kode_customer": "DWIKE",
+      "srs_no": "2950/XII/2026/SRS",
+      "srs_date": "2026-12-09",
+      "srs_customer": "DUA KELINCI, PT.",
+      "srs_product": "ROASTED CORN OIL",
+      "kode_produk": "MT-1100576-0",
+      "srs_total_qty": "600",
+      "srs_remarks": "Open Special Remark",
+      "srs_status": "complete",
+      "name": "Ary Joko Priyanto",
+      "status_next": "complete"
+    },
     {
       "srs_id": "25098",
       "is_replacement": "NO",
@@ -18,7 +171,7 @@
       "srs_remarks": "Open Special Remark",
       "srs_status": "complete",
       "name": "Ary Joko Priyanto",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25097",
@@ -35,7 +188,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Ary Joko Priyanto",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25096",
@@ -52,7 +205,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Budhiarto Halim",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25095",
@@ -69,7 +222,7 @@
       "srs_remarks": "Open Special Remark",
       "srs_status": "complete",
       "name": "Budhiarto Halim",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25094",
@@ -273,7 +426,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Marchelina",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25082",
@@ -3893,8 +4046,8 @@
       "srs_total_qty": "90000",
       "srs_remarks": "Special Remark",
       "srs_status": "complete",
-      "name": "Angel (Sales)",
-      "status_next": "complete"
+      "name": "Marchelina",
+      "status_next": "blank"
     },
     {
       "srs_id": "24869",
