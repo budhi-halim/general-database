@@ -1,8 +1,31 @@
 {
   "draw": 0,
-  "recordsTotal": 6021,
-  "recordsFiltered": 6021,
+  "recordsTotal": 6022,
+  "recordsFiltered": 6022,
   "data": [
+    {
+      "id_tir": "6022",
+      "tir_cetak": "0",
+      "tir_no": "903/XII/2026/TIR",
+      "tir_id_srf": "1638/XII/2026/SRF",
+      "tir_no_srf": "13404",
+      "tir_pic": "79",
+      "id": "79",
+      "pic": "Marchelina",
+      "tir_telp": "+62 813-9523-6588",
+      "tir_ir": "[\"General Product Spesification\",\"Ingredient list\"]",
+      "date_tir": "10-Dec-2026",
+      "tir_additional_remark": "untuk pembanding dengan kode lama sbg penjelasan ke cust saja",
+      "stat": "PENDING",
+      "kat": "ENABLE",
+      "tir_jenis": "Sample Request",
+      "customer": "MAMAT RAHMAT",
+      "customer_code": "",
+      "tujuan_jenis": "RND",
+      "tir_locked_status": "OPEN",
+      "view": "<div class=\"btn-group\"><button type=\"button\" class=\"btn btn-xs btn-info\" onclick=\"edit(6022)\">Detail</button></div>",
+      "view2": "<div class=\"btn-group\"><button type=\"button\" class=\"btn btn-sm btn-primary\" onclick=\"edit(6022)\"><i class=\"fa fa-pencil\"></i> Edit</button><button type=\"button\" onclick=\"hapus(6022)\" class=\"btn btn-sm btn-danger\"><i class=\"fa fa-trash-o\"></i> Hapus</button></div>"
+    },
     {
       "id_tir": "6021",
       "tir_cetak": "1",
@@ -51,7 +74,7 @@
     },
     {
       "id_tir": "6019",
-      "tir_cetak": "1",
+      "tir_cetak": "2",
       "tir_no": "900/XII/2026/TIR",
       "tir_id_srf": "-",
       "tir_no_srf": "0",
