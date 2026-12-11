@@ -1,7 +1,7 @@
 {
   "draw": 0,
-  "recordsTotal": 21088,
-  "recordsFiltered": 21088,
+  "recordsTotal": 21096,
+  "recordsFiltered": 21096,
   "data": [
     {
       "so_created_at": "2020-01-08 09:49:00",
@@ -295048,7 +295048,7 @@
       "so_po_no": "018/CRS/BBU/XII/26",
       "so_sales": "Sucie",
       "so_total_spb": "813821808",
-      "so_status": "pending",
+      "so_status": "approve",
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21160\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
@@ -295132,7 +295132,7 @@
       "so_po_no": "P00673",
       "so_sales": "Bernard Abielius Sugiardja",
       "so_total_spb": "94877916",
-      "so_status": "waiting approval",
+      "so_status": "approve",
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21166\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
@@ -295234,6 +295234,118 @@
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21173\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 08:54:12",
+      "so_id": "21174",
+      "so_no": "108/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "UNILEVER INDONESIA TBK, PT",
+      "so_po_no": "4530933691",
+      "so_sales": "Budhiarto Halim",
+      "so_total_spb": "41625000",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21174\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 09:00:04",
+      "so_id": "21175",
+      "so_no": "109/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "UNILEVER INDONESIA TBK, PT",
+      "so_po_no": "4531663349",
+      "so_sales": "Budhiarto Halim",
+      "so_total_spb": "134865000",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21175\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 09:10:09",
+      "so_id": "21176",
+      "so_no": "110/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "UFI MASUYA NUSANTARA, PT.",
+      "so_po_no": "UFI/PO/RM/26/2887",
+      "so_sales": "Budhiarto Halim",
+      "so_total_spb": "31555912.5",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21176\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 09:17:12",
+      "so_id": "21177",
+      "so_no": "111/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "PT.SEKAR BUMI INDUSTRI",
+      "so_po_no": "PO-26-11-00236/FOOD",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "48511440",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21177\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 09:43:18",
+      "so_id": "21178",
+      "so_no": "112/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "KENCANA MAS MULIA / BP DANNY GO",
+      "so_po_no": "008/PO/30100/12/2026",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "123210000",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21178\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 10:09:34",
+      "so_id": "21179",
+      "so_no": "113/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "CV.TIGA ANUGERAH PANGAN",
+      "so_po_no": "10/XII/FKO/SBY/2026",
+      "so_sales": "TRI HARDI ANGGARA",
+      "so_total_spb": "3496500",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21179\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 13:13:29",
+      "so_id": "21180",
+      "so_no": "114/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "PT. TRIO RASA MAS",
+      "so_po_no": "P00674",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "94877916",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21180\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-11 14:43:19",
+      "so_id": "21181",
+      "so_no": "115/ISI/SPB/XII/2026",
+      "so_date": "2026-12-11",
+      "so_customer": "GLORIA BISCO, PT",
+      "so_po_no": "2026/01637",
+      "so_sales": "TRI HARDI ANGGARA",
+      "so_total_spb": "2042400",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21181\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
     }
   ]
 }
