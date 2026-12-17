@@ -1,7 +1,7 @@
 {
   "draw": 0,
-  "recordsTotal": 21133,
-  "recordsFiltered": 21133,
+  "recordsTotal": 21141,
+  "recordsFiltered": 21141,
   "data": [
     {
       "so_created_at": "2020-01-08 09:49:00",
@@ -295468,7 +295468,7 @@
       "so_po_no": "",
       "so_sales": "Budhiarto Halim",
       "so_total_spb": "3885000",
-      "so_status": "waiting approval",
+      "so_status": "approve",
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21190\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
@@ -295864,6 +295864,118 @@
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21218\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 09:15:20",
+      "so_id": "21219",
+      "so_no": "153/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "SENTRAL MULTIRASA UTAMA, PT",
+      "so_po_no": "PO-2026-000725",
+      "so_sales": "Marchelina",
+      "so_total_spb": "130937731.2",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21219\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 09:21:11",
+      "so_id": "21220",
+      "so_no": "154/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "HEIHEI SUKSES CEMERLANG, PT",
+      "so_po_no": "2601109",
+      "so_sales": "Budhiarto Halim",
+      "so_total_spb": "707625",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21220\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 09:25:04",
+      "so_id": "21221",
+      "so_no": "155/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "SEGAR BUDI SARI, PT.",
+      "so_po_no": "01SBS-260126",
+      "so_sales": "Budhiarto Halim",
+      "so_total_spb": "3607500",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21221\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 09:37:50",
+      "so_id": "21222",
+      "so_no": "156/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "IVAN KURNIAWAN",
+      "so_po_no": "",
+      "so_sales": "Budhiarto Halim",
+      "so_total_spb": "7575750",
+      "so_status": "waiting approval",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21222\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 09:48:01",
+      "so_id": "21223",
+      "so_no": "157/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "MALINDO FOOD DELIGHT, PT.",
+      "so_po_no": "POA-00020318-1",
+      "so_sales": "Budhiarto Halim",
+      "so_total_spb": "16428000",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21223\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 10:47:47",
+      "so_id": "21224",
+      "so_no": "158/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "Fisnack Inovasi Pangan",
+      "so_po_no": "",
+      "so_sales": "Marchelina",
+      "so_total_spb": "5385720",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21224\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 11:19:44",
+      "so_id": "21225",
+      "so_no": "159/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "PT. Selera Hast Indonesia",
+      "so_po_no": "10025",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "2275500",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21225\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-17 13:44:07",
+      "so_id": "21226",
+      "so_no": "160/ISI/SPB/XII/2026",
+      "so_date": "2026-12-17",
+      "so_customer": "CV. GLOBALINDO PANGAN NUSANTARA",
+      "so_po_no": "002/GPN/12/26-PN",
+      "so_sales": "Lily",
+      "so_total_spb": "58570537.5",
+      "so_status": "waiting approval",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21226\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
     }
   ]
 }
