@@ -1,8 +1,110 @@
 {
   "draw": 0,
-  "recordsTotal": 25090,
-  "recordsFiltered": 25090,
+  "recordsTotal": 25096,
+  "recordsFiltered": 25096,
   "data": [
+    {
+      "srs_id": "25211",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "",
+      "srs_no": "3062/XII/2026/SRS",
+      "srs_date": "2026-12-19",
+      "srs_customer": "PT Cipta Rasa Food",
+      "srs_product": "SWEET CORN PREMIX ",
+      "kode_produk": "31602497",
+      "srs_total_qty": "300",
+      "srs_remarks": "Advance",
+      "srs_status": "NEW",
+      "name": "Bernard Abielius Sugiardja",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25210",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "",
+      "srs_no": "3061/XII/2026/SRS",
+      "srs_date": "2026-12-19",
+      "srs_customer": "PT Cipta Rasa Food",
+      "srs_product": "ROASTED CORN PREMIX",
+      "kode_produk": "31602733",
+      "srs_total_qty": "100",
+      "srs_remarks": "Advance",
+      "srs_status": "NEW",
+      "name": "Bernard Abielius Sugiardja",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25209",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": "2658/XI/2026/SRI",
+      "kode_customer": "UNILE",
+      "srs_no": "3060/XII/2026/SRI",
+      "srs_date": "2026-12-19",
+      "srs_customer": "UNILEVER INDONESIA TBK, PT",
+      "srs_product": "HVP WCI",
+      "kode_produk": "HVP WCI",
+      "srs_total_qty": "1000",
+      "srs_remarks": "Open Special Remark",
+      "srs_status": "complete",
+      "name": "Budhiarto Halim",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25208",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "SENMU",
+      "srs_no": "3059/XII/2026/SRS",
+      "srs_date": "2026-12-18",
+      "srs_customer": "SENTRAL MULTIRASA UTAMA, PT",
+      "srs_product": "JAGUNG BAKAR SEASONING",
+      "kode_produk": "31601841",
+      "srs_total_qty": "5400",
+      "srs_remarks": "Advance",
+      "srs_status": "complete",
+      "name": "Marchelina",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25207",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "",
+      "srs_no": "3058/XII/2026/SRS",
+      "srs_date": "2026-12-18",
+      "srs_customer": "Sanjaya Mitra Utama",
+      "srs_product": "ROASTED CORN SEASONING",
+      "kode_produk": "31602195",
+      "srs_total_qty": "200",
+      "srs_remarks": "Advance",
+      "srs_status": "complete",
+      "name": "Bernard Abielius Sugiardja",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25206",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": "2402/X/2026/SRS",
+      "kode_customer": "",
+      "srs_no": "3057/XII/2026/SRS",
+      "srs_date": "2026-12-18",
+      "srs_customer": "PT. TRIO RASA MAS",
+      "srs_product": "SAMBAL BALADO SEASONING",
+      "kode_produk": "31406642",
+      "srs_total_qty": "2000",
+      "srs_remarks": "Open Special Remark",
+      "srs_status": "complete",
+      "name": "Bernard Abielius Sugiardja",
+      "status_next": "complete"
+    },
     {
       "srs_id": "25205",
       "is_replacement": "NO",
@@ -18,7 +120,7 @@
       "srs_remarks": "Open Special Remark",
       "srs_status": "complete",
       "name": "Era Gresia Octavia",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25204",
@@ -35,7 +137,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Marchelina",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25203",
@@ -52,7 +154,7 @@
       "srs_remarks": "Open Special Remark",
       "srs_status": "complete",
       "name": "Budhiarto Halim",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25202",
@@ -69,7 +171,7 @@
       "srs_remarks": "Open Special Remark",
       "srs_status": "complete",
       "name": "Budhiarto Halim",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25201",
@@ -86,7 +188,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Ary Joko Priyanto",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25200",
