@@ -1,7 +1,7 @@
 {
   "draw": 0,
-  "recordsTotal": 21174,
-  "recordsFiltered": 21174,
+  "recordsTotal": 21179,
+  "recordsFiltered": 21179,
   "data": [
     {
       "so_created_at": "2020-01-08 09:49:00",
@@ -296434,10 +296434,80 @@
       "so_po_no": "PO260140",
       "so_sales": "Budhiarto Halim",
       "so_total_spb": "34626450",
-      "so_status": "waiting approval",
+      "so_status": "approve",
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21259\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-21 14:33:42",
+      "so_id": "21260",
+      "so_no": "194/ISI/SPB/XII/2026",
+      "so_date": "2026-12-21",
+      "so_customer": " PT. Niaga Multi Pangan ",
+      "so_po_no": "",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "1847151",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21260\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-21 16:23:04",
+      "so_id": "21261",
+      "so_no": "195/ISI/SPB/XII/2026",
+      "so_date": "2026-12-21",
+      "so_customer": "GUMINDO BOGAMANIS,PT/T.5588898",
+      "so_po_no": "APO0226110008",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "73951441.2",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21261\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-22 09:10:06",
+      "so_id": "21262",
+      "so_no": "196/ISI/SPB/XII/2026",
+      "so_date": "2026-12-22",
+      "so_customer": "GUMINDO BOGAMANIS,PT/T.5588898",
+      "so_po_no": "APO0226110008",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "36569394",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21262\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-22 09:16:04",
+      "so_id": "21263",
+      "so_no": "197/ISI/SPB/XII/2026",
+      "so_date": "2026-12-22",
+      "so_customer": "GUMINDO BOGAMANIS,PT/T.5588898",
+      "so_po_no": "APO6726090004",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "15659880",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21263\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-22 09:45:34",
+      "so_id": "21264",
+      "so_no": "198/ISI/SPB/XII/2026",
+      "so_date": "2026-12-22",
+      "so_customer": "Sanjaya Mitra Utama",
+      "so_po_no": "",
+      "so_sales": "Bernard Abielius Sugiardja",
+      "so_total_spb": "13098000",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21264\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
     }
   ]
 }
