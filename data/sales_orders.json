@@ -1,7 +1,7 @@
 {
   "draw": 0,
-  "recordsTotal": 21184,
-  "recordsFiltered": 21184,
+  "recordsTotal": 21189,
+  "recordsFiltered": 21189,
   "data": [
     {
       "so_created_at": "2020-01-08 09:49:00",
@@ -295916,7 +295916,7 @@
       "so_po_no": "",
       "so_sales": "Budhiarto Halim",
       "so_total_spb": "7575750",
-      "so_status": "waiting approval",
+      "so_status": "approve",
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21222\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
@@ -296224,7 +296224,7 @@
       "so_po_no": "",
       "so_sales": "Bernard Abielius Sugiardja",
       "so_total_spb": "4134750",
-      "so_status": "waiting approval",
+      "so_status": "approve",
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21244\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
@@ -296578,6 +296578,76 @@
       "so_jenis": "REGULER",
       "tax_stat": "TAXABLE",
       "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21269\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-23 15:15:00",
+      "so_id": "21270",
+      "so_no": "204/ISI/SPB/XII/2026",
+      "so_date": "2026-12-23",
+      "so_customer": "PT.Aromatika Nacha Pratama",
+      "so_po_no": "025/PO/ANP/XII/2026",
+      "so_sales": "Iwan",
+      "so_total_spb": "29979999.990000002",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21270\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-24 08:34:32",
+      "so_id": "21271",
+      "so_no": "205/ISI/SPB/XII/2026",
+      "so_date": "2026-12-24",
+      "so_customer": "TAMAN SAFARI INDONESIA",
+      "so_po_no": "PO-BGR-1226-24838",
+      "so_sales": "Marchelina",
+      "so_total_spb": "4079016.9",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21271\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-24 08:38:19",
+      "so_id": "21272",
+      "so_no": "206/ISI/SPB/XII/2026",
+      "so_date": "2026-12-24",
+      "so_customer": "PT.Royal Safari Garden",
+      "so_po_no": "P261210085",
+      "so_sales": "Marchelina",
+      "so_total_spb": "2106058.5",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21272\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-24 11:04:36",
+      "so_id": "21273",
+      "so_no": "207/ISI/SPB/XII/2026",
+      "so_date": "2026-12-24",
+      "so_customer": "DUA KELINCI, PT.",
+      "so_po_no": "26040680",
+      "so_sales": "Ary Joko Priyanto",
+      "so_total_spb": "45627660",
+      "so_status": "approve",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21273\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
+    },
+    {
+      "so_created_at": "2026-12-24 13:18:24",
+      "so_id": "21274",
+      "so_no": "208/ISI/SPB/XII/2026",
+      "so_date": "2026-12-24",
+      "so_customer": "Fisnack Inovasi Pangan",
+      "so_po_no": "",
+      "so_sales": "Marchelina",
+      "so_total_spb": "5385720",
+      "so_status": "waiting approval",
+      "so_jenis": "REGULER",
+      "tax_stat": "TAXABLE",
+      "view": "<div class=\"btn-group\"> <a href=\"http://apps.islandsunindonesia.com:81/islandsun/sales-order/edit/21274\" class=\"btn btn-info btn-xs\"><span class=\"txt-white fa fa-eye\"></span> Detail</a>"
     }
   ]
 }
