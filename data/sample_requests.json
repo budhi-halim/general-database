@@ -26,7 +26,7 @@
       "sr_srtype": "Improvement",
       "sr_status": "PROCESS RND",
       "tot_item": "2 Items",
-      "sr_statkirimbarang": "Blank",
+      "sr_statkirimbarang": "Partial Ready",
       "sr_created_at": "2026-12-23 00:00:00",
       "sr_statfeedback": "BLANK",
       "view": "<button class=\"btn btn-primary btn-xs\" onclick=\"detailData(13477)\" ><span class=\"txt-white fa fa-chevron-right\"></span> Detail</button>"
@@ -54,7 +54,7 @@
       "sr_srtype": "Improvement",
       "sr_status": "PROCESS RND",
       "tot_item": "1 Items",
-      "sr_statkirimbarang": "Blank",
+      "sr_statkirimbarang": "Ready",
       "sr_created_at": "2026-12-23 00:00:00",
       "sr_statfeedback": "BLANK",
       "view": "<button class=\"btn btn-primary btn-xs\" onclick=\"detailData(13475)\" ><span class=\"txt-white fa fa-chevron-right\"></span> Detail</button>"
@@ -67,8 +67,8 @@
       "sr_customer": "MIRASA FOOD INDUSTRY.PT",
       "sr_srtype": "Improvement",
       "sr_status": "PROCESS RND",
-      "tot_item": "1 Items",
-      "sr_statkirimbarang": "Blank",
+      "tot_item": "2 Items",
+      "sr_statkirimbarang": "Ready",
       "sr_created_at": "2026-12-22 00:00:00",
       "sr_statfeedback": "BLANK",
       "view": "<button class=\"btn btn-primary btn-xs\" onclick=\"detailData(13474)\" ><span class=\"txt-white fa fa-chevron-right\"></span> Detail</button>"
@@ -586,7 +586,7 @@
       "sr_srtype": "General Request",
       "sr_status": "PROCESS RND",
       "tot_item": "2 Items",
-      "sr_statkirimbarang": "Blank",
+      "sr_statkirimbarang": "Ready",
       "sr_created_at": "2026-12-15 00:00:00",
       "sr_statfeedback": "BLANK",
       "view": "<button class=\"btn btn-primary btn-xs\" onclick=\"detailData(13437)\" ><span class=\"txt-white fa fa-chevron-right\"></span> Detail</button>"

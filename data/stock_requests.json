@@ -1,8 +1,42 @@
 {
   "draw": 0,
-  "recordsTotal": 25120,
-  "recordsFiltered": 25120,
+  "recordsTotal": 25122,
+  "recordsFiltered": 25122,
   "data": [
+    {
+      "srs_id": "25237",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "NAGAS",
+      "srs_no": "3088/XII/2026/SRS",
+      "srs_date": "2026-12-24",
+      "srs_customer": "SUMBER INTI PANGAN, PT.",
+      "srs_product": "SAVOURY POWDER",
+      "kode_produk": "MT-766631",
+      "srs_total_qty": "50",
+      "srs_remarks": "Advance",
+      "srs_status": "Waiting Approval",
+      "name": "Bernard Abielius Sugiardja",
+      "status_next": "blank"
+    },
+    {
+      "srs_id": "25236",
+      "is_replacement": "NO",
+      "is_olddata": "0",
+      "srs_srs_no": null,
+      "kode_customer": "NAGAS",
+      "srs_no": "3087/XII/2026/SRS",
+      "srs_date": "2026-12-24",
+      "srs_customer": "SUMBER INTI PANGAN, PT.",
+      "srs_product": "ONION POWDER",
+      "kode_produk": "31802435",
+      "srs_total_qty": "160",
+      "srs_remarks": "Advance",
+      "srs_status": "Waiting Approval",
+      "name": "Bernard Abielius Sugiardja",
+      "status_next": "blank"
+    },
     {
       "srs_id": "25235",
       "is_replacement": "NO",
@@ -18,7 +52,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Marchelina",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25234",
@@ -35,7 +69,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Budhiarto Halim",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25233",
@@ -86,7 +120,7 @@
       "srs_remarks": "Advance",
       "srs_status": "complete",
       "name": "Era Gresia Octavia",
-      "status_next": "blank"
+      "status_next": "complete"
     },
     {
       "srs_id": "25230",
